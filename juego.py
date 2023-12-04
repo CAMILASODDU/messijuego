@@ -2,6 +2,8 @@ import pygame
 import random
 import sys
 
+import utils.transport
+import utils.session
 pygame.init()
 
 WIDTH, HEIGHT = 800, 600
